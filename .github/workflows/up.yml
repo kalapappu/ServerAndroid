@@ -1,1 +1,44 @@
+name: Unpack ZIP for Hosting (render-deploy branch)
 
+on:
+  workflow_dispatch:
+
+jobs:
+  unpack:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Extract latest ZIP and publish render-deploy branch
+        run: |
+          set -e
+          ZIP=$(ls -t *.zip 2>/dev/null | head -n 1 || true)
+          if [ -z "$ZIP" ]; then
+            echo "Repo root me koi .zip nahi mili!"
+            exit 1
+          fi
+          echo "Using ZIP: $ZIP"
+          rm -rf /tmp/unp && mkdir -p /tmp/unp
+          unzip -q "$ZIP" -d /tmp/unp
+          PKG=$(find /tmp/unp -maxdepth 3 -name package.json | head -n 1 || true)
+          if [ -z "$PKG" ]; then
+            echo "ZIP ke andar package.json nahi mila!"
+            exit 1
+          fi
+          PROJ=$(dirname "$PKG")
+          echo "Project root: $PROJ"
+          git config user.name "pappu-deploy-bot"
+          git config user.email "pappu-deploy-bot@users.noreply.github.com"
+          git checkout -B render-deploy
+          git rm -rq . || true
+          cp -a "$PROJ/." ./
+          rm -f ./*.zip
+          rm -rf .github
+          git add -A
+          git commit -m "Deploy snapshot from $ZIP" || echo "nothing to commit"
+          git push -f origin render-deploy
