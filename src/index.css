@@ -1,0 +1,336 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --font-display: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-body: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+    color-scheme: light;
+  }
+
+  html.dark {
+    color-scheme: dark;
+  }
+
+  body {
+    font-family: var(--font-body);
+    background-color: #f8f9fa;
+    color: #0f172a;
+    transition: background-color 180ms ease, color 180ms ease;
+  }
+
+  html.dark body {
+    background-color: #090d16;
+    color: #f1f5f9;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  .font-display {
+    font-family: var(--font-display);
+  }
+
+  .font-mono,
+  code,
+  pre {
+    font-family: var(--font-mono);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.headline-balance {
+  text-wrap: balance;
+}
+
+/* ==========================================================================
+   Midnight Dark Studio Theme (Default) — Pappu Only Etsy
+   Body: #090d16 | Panels: #111726 / #171f33 | Accents: Cyan #06b6d4->#22d3ee,
+   Electric Purple #6366f1/#7c3aed, Gold #f59e0b, Alert Red #dc2626
+   ========================================================================== */
+html.dark .bg-\[\#F8F9FA\],
+html.dark .bg-\[\#FAF9F6\] {
+  background-color: #090d16 !important;
+}
+
+html.dark .bg-white {
+  background-color: #111726 !important;
+}
+
+html.dark .bg-slate-50,
+html.dark .bg-slate-50\/70,
+html.dark .bg-slate-50\/60 {
+  background-color: #171f33 !important;
+}
+
+html.dark .bg-slate-100 {
+  background-color: #1c253d !important;
+}
+
+/* Phase panels use translucent slate surfaces — map them dark too,
+   otherwise light boxes + dark-mode pale text = invisible buttons */
+html.dark .bg-slate-100\/70,
+html.dark .bg-slate-100\/60,
+html.dark .bg-slate-100\/50 {
+  background-color: #1c253d !important;
+}
+
+html.dark .bg-slate-200,
+html.dark .bg-slate-200\/70,
+html.dark .bg-slate-200\/60,
+html.dark .bg-slate-200\/50 {
+  background-color: #232f4d !important;
+}
+
+html.dark .bg-slate-50\/70,
+html.dark .bg-slate-50\/60,
+html.dark .bg-slate-50\/50,
+html.dark .bg-slate-50\/40 {
+  background-color: #171f33 !important;
+}
+
+html.dark .bg-white\/90 {
+  background-color: rgba(17, 23, 38, 0.92) !important;
+}
+
+/* Full audit pass — every remaining light surface mapped dark.
+   Unmapped light bg + dark-mode pale text = invisible buttons. */
+html.dark .bg-slate-50,
+html.dark .bg-slate-50\/80 {
+  background-color: #171f33 !important;
+}
+
+html.dark .bg-orange-50\/40,
+html.dark .bg-orange-50\/50 {
+  background-color: rgba(6, 182, 212, 0.14) !important;
+}
+
+html.dark .bg-red-50\/60,
+html.dark .bg-red-50\/70 {
+  background-color: rgba(220, 38, 38, 0.16) !important;
+}
+
+html.dark .bg-cyan-50\/60,
+html.dark .bg-emerald-50\/60 {
+  background-color: rgba(6, 182, 212, 0.14) !important;
+}
+
+html.dark .bg-amber-100,
+html.dark .bg-cyan-100,
+html.dark .bg-emerald-100,
+html.dark .bg-red-100,
+html.dark .bg-orange-100 {
+  background-color: rgba(148, 163, 184, 0.16) !important;
+}
+
+html.dark .bg-rose-50 {
+  background-color: rgba(244, 63, 94, 0.13) !important;
+}
+
+html.dark .border-rose-200,
+html.dark .border-rose-300,
+html.dark .border-amber-300,
+html.dark .border-cyan-300 {
+  border-color: #2d3c5c !important;
+}
+
+html.dark .divide-slate-200 > :not(:last-child) {
+  border-color: #1f2b45 !important;
+}
+
+html.dark .text-slate-950 {
+  color: #f8fafc !important;
+}
+
+html.dark .text-amber-900,
+html.dark .text-cyan-900,
+html.dark .text-emerald-900,
+html.dark .text-red-900,
+html.dark .text-rose-700 {
+  color: #e2e8f0 !important;
+}
+
+html.dark .hover\:bg-slate-50:hover,
+html.dark .hover\:bg-slate-100:hover,
+html.dark .hover\:bg-slate-200:hover {
+  background-color: #212c47 !important;
+}
+
+html.dark .border-slate-200 {
+  border-color: #1f2b45 !important;
+}
+
+html.dark .border-slate-300 {
+  border-color: #2d3c5c !important;
+}
+
+html.dark .border-slate-100,
+html.dark .divide-slate-100 > :not(:last-child) {
+  border-color: #1b243b !important;
+}
+
+html.dark .text-slate-900 {
+  color: #f8fafc !important;
+}
+
+html.dark .text-slate-800 {
+  color: #e2e8f0 !important;
+}
+
+html.dark .text-slate-700 {
+  color: #cbd5e1 !important;
+}
+
+html.dark .text-slate-600 {
+  color: #94a3b8 !important;
+}
+
+html.dark .text-slate-500 {
+  color: #7c8da8 !important;
+}
+
+html.dark .text-slate-400 {
+  color: #64748b !important;
+}
+
+/* Midnight Primary Gradient Buttons (Cyan #06b6d4 -> Electric Purple #6366f1) with soft glow */
+html.dark .bg-orange-700,
+html.dark .bg-orange-600 {
+  background-image: linear-gradient(135deg, #06b6d4 0%, #6366f1 100%) !important;
+  background-color: #06b6d4 !important;
+  border-color: rgba(34, 211, 238, 0.35) !important;
+  color: #ffffff !important;
+  box-shadow: 0 4px 16px rgba(6, 182, 212, 0.25), 0 0 1px rgba(124, 58, 237, 0.45);
+}
+
+html.dark .hover\:bg-orange-800:hover,
+html.dark .hover\:bg-orange-700:hover {
+  background-image: linear-gradient(135deg, #22d3ee 0%, #7c3aed 100%) !important;
+  box-shadow: 0 6px 20px rgba(34, 211, 238, 0.34), 0 0 12px rgba(99, 102, 241, 0.3);
+}
+
+/* Active navigation highlights & cyan accents in Midnight Dark */
+html.dark .bg-orange-50,
+html.dark .bg-orange-50\/70 {
+  background-color: rgba(6, 182, 212, 0.14) !important;
+}
+
+html.dark .border-orange-200,
+html.dark .border-orange-300 {
+  border-color: rgba(34, 211, 238, 0.36) !important;
+}
+
+html.dark .text-orange-800,
+html.dark .text-orange-700,
+html.dark .text-orange-600 {
+  color: #22d3ee !important;
+}
+
+html.dark .hover\:text-orange-800:hover {
+  color: #67e8f9 !important;
+}
+
+/* Electric Purple accents */
+html.dark .bg-indigo-50,
+html.dark .bg-purple-50 {
+  background-color: rgba(99, 102, 241, 0.15) !important;
+}
+
+html.dark .border-indigo-200,
+html.dark .border-purple-200 {
+  border-color: rgba(124, 58, 237, 0.38) !important;
+}
+
+html.dark .text-indigo-700,
+html.dark .text-indigo-800,
+html.dark .text-purple-700,
+html.dark .text-purple-800 {
+  color: #a5b4fc !important;
+}
+
+/* Emerald / Success accents */
+html.dark .bg-emerald-50,
+html.dark .bg-emerald-50\/60 {
+  background-color: rgba(16, 185, 129, 0.13) !important;
+}
+
+html.dark .border-emerald-200 {
+  border-color: rgba(16, 185, 129, 0.35) !important;
+}
+
+html.dark .text-emerald-700,
+html.dark .text-emerald-800,
+html.dark .text-emerald-900 {
+  color: #34d399 !important;
+}
+
+/* Gold / Highlight accents (#f59e0b) */
+html.dark .bg-amber-50 {
+  background-color: rgba(245, 158, 11, 0.14) !important;
+}
+
+html.dark .border-amber-200 {
+  border-color: rgba(245, 158, 11, 0.38) !important;
+}
+
+html.dark .text-amber-700,
+html.dark .text-amber-800,
+html.dark .text-amber-900 {
+  color: #fbbf24 !important;
+}
+
+/* Alert Red (#dc2626) */
+html.dark .bg-red-50 {
+  background-color: rgba(220, 38, 38, 0.16) !important;
+}
+
+html.dark .border-red-200 {
+  border-color: rgba(220, 38, 38, 0.4) !important;
+}
+
+html.dark .text-red-700,
+html.dark .text-red-800 {
+  color: #f87171 !important;
+}
+
+/* Cyan accents */
+html.dark .bg-cyan-50 {
+  background-color: rgba(6, 182, 212, 0.14) !important;
+}
+
+html.dark .border-cyan-200 {
+  border-color: rgba(34, 211, 238, 0.35) !important;
+}
+
+html.dark .text-cyan-700,
+html.dark .text-cyan-800 {
+  color: #22d3ee !important;
+}
+
+/* Inputs & Selects in Midnight Dark */
+html.dark input,
+html.dark select,
+html.dark textarea {
+  background-color: #0b1120 !important;
+  color: #f8fafc !important;
+  border-color: #2b3957 !important;
+}
+
+html.dark input:focus,
+html.dark select:focus,
+html.dark textarea:focus {
+  outline: none;
+  border-color: #06b6d4 !important;
+  box-shadow: 0 0 0 2px rgba(6, 182, 212, 0.22);
+}
+
+html.dark input::placeholder,
+html.dark textarea::placeholder {
+  color: #64748b !important;
+}

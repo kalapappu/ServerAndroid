@@ -1,0 +1,47 @@
+{
+  "name": "pappu-only-etsy",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "main": "electron/main.cjs",
+  "scripts": {
+    "dev": "tsx server.ts",
+    "start": "node server.ts",
+    "start:prod": "node dist-server/server.mjs",
+    "build": "vite build",
+    "build:server": "esbuild server.ts --bundle --platform=node --format=esm --target=node20 --minify --external:vite --external:bufferutil --external:utf-8-validate --external:sharp --external:jimp --external:link-preview-js --external:pino-pretty --banner:js=\"import { createRequire } from 'module'; const require = createRequire(import.meta.url);\" --outfile=dist-server/server.mjs && node -e \"const fs=require('fs');if(fs.existsSync('node_modules/unicode-properties/data.trie'))fs.copyFileSync('node_modules/unicode-properties/data.trie','dist-server/data.trie');\"",
+    "dist": "npm run build && npm run build:server && npx electron-builder --win --config electron/electron-builder.json",
+    "preview": "vite preview",
+    "clean": "rm -rf dist server.js",
+    "lint": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@google/genai": "^3.6.1",
+    "@tailwindcss/vite": "^4.3.3",
+    "@types/qrcode": "^1.5.6",
+    "@vitejs/plugin-react": "^6.1.1",
+    "@whiskeysockets/baileys": "^7.0.0-rc14",
+    "dotenv": "^17.2.3",
+    "express": "^4.21.2",
+    "jszip": "^3.10.2",
+    "lucide-react": "^0.546.0",
+    "motion": "^12.23.24",
+    "pdfkit": "^0.21.0",
+    "pino": "^10.4.0",
+    "qrcode": "^1.5.4",
+    "react": "^19.0.1",
+    "react-dom": "^19.0.1",
+    "vite": "^8.3.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.14.0",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "autoprefixer": "^10.4.21",
+    "esbuild": "^0.25.0",
+    "tailwindcss": "^4.3.3",
+    "tsx": "^4.21.0",
+    "typescript": "^7.0.2",
+    "@types/express": "^4.17.21"
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "appId": "com.sssoft.pappuonlyetsy",
+  "productName": "Pappu Only Etsy",
+  "copyright": "Copyright © 2026 S S Soft Automation Technologies",
+  "directories": {
+    "output": "release-windows"
+  },
+  "extraMetadata": {
+    "main": "electron/main.cjs"
+  },
+  "asar": true,
+  "compression": "normal",
+  "asarUnpack": [
+    "dist-server/**",
+    "dist/**"
+  ],
+  "files": [
+    "electron/main.cjs",
+    "electron/preload.cjs",
+    "electron/icon.ico",
+    "electron/icon.png",
+    "dist/**/*",
+    "dist-server/**/*",
+    {
+      "from": "public",
+      "to": "dist-server/public",
+      "filter": [
+        "**/*",
+        "!**/*.zip",
+        "!**/*.pdf"
+      ]
+    },
+    "package.json",
+    "!node_modules/**/*",
+    "!**/.env",
+    "!**/*.env",
+    "!data/**/*",
+    "!src/**/*",
+    "!server.ts",
+    "!release-windows/**/*"
+  ],
+  "win": {
+    "icon": "electron/icon.ico",
+    "target": [
+      {
+        "target": "nsis",
+        "arch": ["x64"]
+      },
+      {
+        "target": "portable",
+        "arch": ["x64"]
+      }
+    ]
+  },
+  "nsis": {
+    "oneClick": false,
+    "allowToChangeInstallationDirectory": true,
+    "createDesktopShortcut": true,
+    "createStartMenuShortcut": true,
+    "deleteAppDataOnUninstall": false,
+    "runAfterFinish": true,
+    "shortcutName": "Pappu Only Etsy",
+    "installerIcon": "electron/icon.ico",
+    "uninstallerIcon": "electron/icon.ico",
+    "installerHeaderIcon": "electron/icon.ico",
+    "artifactName": "Pappu-Only-Etsy-Setup.exe"
+  },
+  "portable": {
+    "artifactName": "Pappu-Only-Etsy-Portable.exe"
+  }
+}

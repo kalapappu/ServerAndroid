@@ -1,0 +1,92 @@
+================================================================================
+   PAPPU ONLY ETSY — WINDOWS DESKTOP (.EXE) BANANE KA COMPLETE MANUAL
+   S S Soft Automation Technologies | admin@sairatex.com | +92 316 1146799
+================================================================================
+
+SECURITY GUARANTEE (100% CLEAN BUILD):
+- Is ZIP aur is se banne wali .EXE mein AAPKI KOI BHI PERSONAL API KEY
+  (Gemini, OpenRouter, Telegram Bot Token, Etsy) SHAMIL NAHI HOGI!
+- Har buyer ke PC par pehli baar app khulne par khud-ba-khud ek KHALI
+  API Keys file banegi jismein buyer apni khud ki keys dalega.
+- Buyer ko na Chrome kholna padega, na Node.js install karna padega!
+
+================================================================================
+TAREEQA 1: APNE WINDOWS PC PAR 1-CLICK .EXE BANANA (SAB SE AASAN — NO INSTALL!)
+================================================================================
+
+Aapko apne PC par Node.js ALAG SE INSTALL KARNE KI ZAROORAT NAHI!
+Hamara script khud portable Node.js download karke aapki .EXE bana dega.
+
+Step 1: Is ZIP file ko apne Windows PC par kisi folder mein Extract karein
+        (maslan: D:\PappuOnlyEtsy\).
+
+Step 2: Folder ke andar "Build-Windows-EXE.bat" file par DOUBLE-CLICK karein.
+
+Step 3: Black window khulegi — 3 se 5 minute intezar karein (internet ON rakhein):
+        - Agar PC par Node.js nahi hoga to yeh khud Portable Node.js download karega
+        - Pappu Logo ko Windows Icon banayega
+        - Poora software Electron Desktop App mein pack karega
+
+Step 4: Complete hone par khud-ba-khud "release-windows" folder khul jayega!
+        Usmein aapko 2 READY-TO-SELL .EXE files milengi:
+
+        1) Pappu-Only-Etsy-Setup.exe
+           -> Professional Windows Installer (Next -> Next -> Install + Desktop Icon)
+        2) Pappu-Only-Etsy-Portable.exe
+           -> Single-File Portable App (Bina install kiye seedha double-click se chale!)
+
+BAS! Ab aap har buyer ko sirf inmein se koi ek .EXE file sell/send kar sakte hain!
+
+================================================================================
+TAREEQA 2: FREE GITHUB CLOUD PAR .EXE BANANA (PC PAR KUCH BHI RUN KIYE BAGHAIR!)
+================================================================================
+
+Agar aap chahte hain ke aapke PC par kuch bhi download/build na ho aur
+GitHub ka free Windows server aapke liye .EXE bana kar de:
+
+Step 1: Free GitHub Account Banayein:
+        - Browser mein https://github.com kholein aur apni email se FREE account banayein.
+
+Step 2: Nayi PRIVATE Repository Banayein (Zaroori: PRIVATE select karein!):
+        - Upar "+" button click karein -> "New repository"
+        - Repository Name likhein: pappu-only-etsy
+        - Privacy option lazmi "Private" select karein (taake aapka code koi aur na dekhe!)
+        - "Create repository" par click karein.
+
+Step 3: Project Files Upload Karein:
+        - Repository khulne par "uploading an existing file" link par click karein.
+        - Apne extract kiye hue folder ki SAARI files aur folders (samet ".github" folder!)
+          drag & drop karke upload karein aur neeche "Commit changes" dabayein.
+        - (Tip: Agar ".github" folder browser drag-drop mein chhoot jaye, to
+          GitHub Desktop free app se poora folder 1 click mein push kar dein!)
+
+Step 4: Ready .EXE Download Karein (4–5 Minute Mein!):
+        - Upar repository ke "Actions" tab par click karein.
+        - Aapko "Build Pappu Only Etsy Windows EXE" chalta hua dikhega
+          (ya left side par us workflow ko click karke "Run workflow" dabayein).
+        - Jab green tick (✓) aa jaye, us build par click karein.
+        - Neeche "Artifacts" section mein "Pappu-Only-Etsy-Windows-EXE" par click karein
+          -> Aapke PC par seedha ready Setup.exe aur Portable.exe download ho jayengi!
+
+================================================================================
+BUYER KE PC PAR APP CHALANE AUR API KEYS DALNE KA TAREEQA (SUPER EASY!)
+================================================================================
+
+1. Buyer "Pappu-Only-Etsy-Setup.exe" install karega (ya Portable.exe double-click karega).
+2. Seedha "Pappu Only Etsy" ki apni Dark/Day Desktop Window khulegi (Chrome nahi khulega!).
+3. Buyer apni License Key dal kar software activate karega.
+4. API Keys aur Telegram Bot connect karne ke liye:
+   - App ke sab se upar Menu mein click karein:
+     "API Keys & Setup" -> "Open API Keys File (Notepad)"  (Shortcut: Ctrl + K)
+   - Notepad khul jayega jismein pehle se exact naam likhe honge:
+       GEMINI_API_KEY=
+       TELEGRAM_BOT_TOKEN=
+       OPENROUTER_API_KEY=
+       ETSY_API_KEYSTRING=
+   - Buyer apni keys "=" ke baad paste karega aur Ctrl + S se Save karega.
+   - Phir upar Menu mein click karein:
+     "API Keys & Setup" -> "Restart Engine & Reload Keys"  (Shortcut: Ctrl + Shift + R)
+5. Done! Software aur buyer ka Telegram Bot foran LIVE chal padenge!
+
+NOTE: Jab tak PC ON aur App open/minimized rahegi, Telegram Bot 24/7 free reply karta rahega.
+================================================================================

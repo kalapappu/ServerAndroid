@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: pappu-only-etsy
+    runtime: node
+    plan: free
+    branch: render-deploy
+    buildCommand: npm install --legacy-peer-deps && npm run build && npm run build:server
+    startCommand: npm run start:prod
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_VERSION
+        value: "22.14.0"
+      - key: NODE_ENV
+        value: production
+      - key: PAPPU_DIST_DIR
+        value: ./dist
